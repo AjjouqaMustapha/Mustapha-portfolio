@@ -1,0 +1,135 @@
+.about__container {
+    grid-template-columns: 3fr 9fr ;
+    column-gap: 1.875rem;
+}
+
+.about__data {
+    padding: 1.875rem;
+    background-color: var(--container-color);
+    box-shadow: var(--shadow);
+    border-radius: var(--border-radius);
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 1.875rem;
+    align-items: flex-start;
+    position: relative;
+}
+
+.about__data::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 15px solid var(--container-color);
+    position: absolute;
+    left: -0.93rem;
+    top: 20%;
+
+}
+
+.about__description {
+    font-size: var(--normal-font-size);
+    line-height: 1.8;
+    text-align: justify;
+    color: var(--text-color);
+    margin-bottom: 1.875rem;
+}
+
+.about__skills {
+    row-gap: 1.2rem;
+}
+
+.skills__title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.625rem;
+}
+
+.skills__name {
+    font-size: var(--normal-font-size);
+    color: var(--title-color);
+    font-weight: var(--font-medium);
+}
+
+.skills__number {
+    line-height: 1.2;
+    font-size: var(--small-font-size);
+    color: var(--text-color);
+}
+
+.skills__bar,
+.skills__percentage {
+    height: 0.5rem;
+    background-color: var(--text-color);
+    border-radius: var(--border-radius);
+}
+
+.skills__bar {
+    background-color: #f1f1f1;
+}
+
+.skills__percentage {
+    display: block;
+    background-color: rgb(255, 209, 92);
+}
+
+
+.about__boxes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 1.875rem;
+    row-gap: 1.875rem;
+    margin-top: 4.35rem;
+}
+
+.about__box {
+    display: flex;
+    column-gap: 1.5rem;
+}
+
+.about__icon {
+    font-size: var(--h1-font-size);
+    color: #dedeea;
+}
+
+.about__title {
+    font-size: 1.875rem;
+}
+
+
+@media screen and (max-width : 1024px) {
+    .about__container {
+        grid-template-columns: 720px;
+        justify-content: center;
+        row-gap: 1.875rem;
+    }
+
+    .about__img {
+        justify-self: center;
+    }
+
+    .about__box {
+        flex-direction: column;
+        row-gap: .5rem;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width : 798px) {
+    .about__container {
+        grid-template-columns: repeat(1,70%);
+    }
+
+    .about__data {
+        grid-template-columns: 1fr;
+        gap: 1.875rem;
+    }
+
+    .about__boxes {
+        grid-template-columns: repeat(2,35%);
+        row-gap: 4rem;
+        justify-content: center;
+    }
+
+}

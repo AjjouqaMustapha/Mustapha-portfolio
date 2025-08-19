@@ -1,0 +1,98 @@
+.pricing__container {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+}
+
+.pricing__item {
+    padding: 1.875rem 2.5rem;
+    background-color: var(--container-color);
+    text-align: center;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    transition: .3s ease;
+}
+
+.pricing__item:hover {
+    transform: translateY(-50px) scale(1.09);
+    z-index: 1000;
+}
+
+.pricing__plan {
+    margin: 1.25rem 0;
+    font-size: var(--h2-font-size);
+
+}
+
+.pricing__title,
+.pricing__support {
+    margin-bottom: 1rem;
+}
+
+.price {
+    font-size: var(--h1-font-size);
+    font-weight: var(--font-bold);
+}
+
+.price em {
+    font-style: normal;
+    font-size: var(--small-font-size);
+    margin-right: 0.5rem;
+    vertical-align: super;
+}
+
+.price span {
+    font-size: var(--normal-font-size);
+    font-weight: 400;
+    margin-left: 0.75rem;
+}
+
+.pricing__item .btn {
+    margin-top: 1.25rem;
+}
+
+.pricing__item.best {
+    padding: 3.4rem 2.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+
+.badge {
+    position: absolute;
+    top: 2.797rem;
+    left: 0;
+    color: white;
+    background-color: var(--first-color);
+    transform: rotate(-90deg);
+    padding: 0.25rem 0.75rem;
+    font-size: var(--small-font-size);
+    border-top-left-radius: var(--border-radius);
+    border-bottom-left-radius: var(--border-radius);
+
+}
+
+
+@media screen and (max-width : 1024px) {
+    .pricing__container {
+        grid-template-columns: repeat(3, 30%);
+        align-items: center;
+        justify-content: center;
+        gap: 1.875rem;
+
+    }
+
+    .pricing__item.best {
+        padding: 1.875rem 2.5rem;
+    }
+
+
+}
+
+@media screen and (max-width : 798px) {
+    .pricing__container {
+        grid-template-columns: repeat(1, 70%);
+        align-items: center;
+    }
+
+
+}
